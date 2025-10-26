@@ -37,7 +37,7 @@ You can disable the crash reporting feature in the app's advanced settings if yo
 
 ### Manual log collection
 
-The app logs can be sent to your Stash server manually by following these steps:
+The app logs can be sent to your server manually by following these steps:
 1. Open the app
 2. Perform the steps that cause the issue
 3. Open the app's settings
