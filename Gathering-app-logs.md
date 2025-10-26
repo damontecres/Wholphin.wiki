@@ -20,7 +20,7 @@ The logs usually do not contain any personal information, but they will contain 
 - The app version
 - The app's settings
 - The date and time including your time zone
-- The URL of your Stash server
+- The URL of your server
 - Possibly the UUIDs of your servers, users, or media items
 
 *Always review the logs before sharing them publicly to ensure they do not contain any personal information!*
