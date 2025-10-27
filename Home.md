@@ -23,5 +23,6 @@ See [install instructions](https://github.com/damontecres/Wholphin?tab=readme-ov
 ### Other
 - [ ] [Alternative player backends](https://github.com/damontecres/Wholphin/issues/14)
 - ✅ Remote control
+- [ ] Sync play support
 
 ## [Gathering app logs](https://github.com/damontecres/Wholphin/wiki/Gathering-app-logs)
