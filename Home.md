@@ -21,9 +21,9 @@ See [install instructions](https://github.com/damontecres/Wholphin?tab=readme-ov
 - [ ] Profile PIN protection
 
 ### Other
-- [ ] [Alternative player backends](https://github.com/damontecres/Wholphin/issues/14)
 - ✅ Remote control
+- ✅ [Option to override direct play](https://github.com/damontecres/Wholphin/issues/97)
+- [ ] [Alternative player backends](https://github.com/damontecres/Wholphin/issues/14)
 - [ ] Sync play support
-- [ ] [Option to override direct play](https://github.com/damontecres/Wholphin/issues/97)
 
 ## [Gathering app logs](https://github.com/damontecres/Wholphin/wiki/Gathering-app-logs)
