@@ -15,8 +15,8 @@ See [install instructions](https://github.com/damontecres/Wholphin?tab=readme-ov
 
 ### UI/UX Improvements
 - ✅ Nav drawer customization
+- ✅ [Subtitle styling](https://github.com/damontecres/Wholphin/issues/11)
 - [ ] [Filter libraries](https://github.com/damontecres/Wholphin/issues/13)
-- [ ] [Subtitle styling](https://github.com/damontecres/Wholphin/issues/11)
 - [ ] Predictive audio & subtitle track choices
 - [ ] Profile PIN protection
 
@@ -24,6 +24,6 @@ See [install instructions](https://github.com/damontecres/Wholphin?tab=readme-ov
 - ✅ Remote control
 - ✅ [Option to override direct play](https://github.com/damontecres/Wholphin/issues/97)
 - [ ] [Alternative player backends](https://github.com/damontecres/Wholphin/issues/14)
-- [ ] Sync play support
+- [ ] [Sync play support](https://github.com/damontecres/Wholphin/issues/203)
 
 ## [Gathering app logs](https://github.com/damontecres/Wholphin/wiki/Gathering-app-logs)
