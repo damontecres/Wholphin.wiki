@@ -23,7 +23,7 @@ See [install instructions](https://github.com/damontecres/Wholphin?tab=readme-ov
 ### Other
 - ✅ Remote control
 - ✅ [Option to override direct play](https://github.com/damontecres/Wholphin/issues/97)
-- [ ] [Alternative player backends](https://github.com/damontecres/Wholphin/issues/14)
+- ✅ [Alternative player backends](https://github.com/damontecres/Wholphin/issues/14)
 - [ ] [Sync play support](https://github.com/damontecres/Wholphin/issues/203)
 
 ## [Gathering app logs](https://github.com/damontecres/Wholphin/wiki/Gathering-app-logs)
