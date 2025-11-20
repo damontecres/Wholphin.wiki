@@ -12,13 +12,14 @@ See [install instructions](https://github.com/damontecres/Wholphin?tab=readme-ov
 - ✅ [Pass out protection](https://github.com/damontecres/Wholphin/issues/7)
 - ✅ [Support Live TV & DVR](https://github.com/damontecres/Wholphin/issues/2)
 - [ ] [Support Music](https://github.com/damontecres/Wholphin/issues/1)
+- [ ] [Support Music Videos](https://github.com/damontecres/Wholphin/issues/267)
 
 ### UI/UX Improvements
 - ✅ Nav drawer customization
 - ✅ [Subtitle styling](https://github.com/damontecres/Wholphin/issues/11)
 - [ ] [Filter libraries](https://github.com/damontecres/Wholphin/issues/13)
+- [ ] [Profile PIN protection](https://github.com/damontecres/Wholphin/issues/268)
 - [ ] Predictive audio & subtitle track choices
-- [ ] Profile PIN protection
 
 ### Other
 - ✅ Remote control
