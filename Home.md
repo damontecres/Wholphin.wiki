@@ -17,7 +17,7 @@ See [install instructions](https://github.com/damontecres/Wholphin?tab=readme-ov
 ### UI/UX Improvements
 - ✅ Nav drawer customization
 - ✅ [Subtitle styling](https://github.com/damontecres/Wholphin/issues/11)
-- [ ] [Filter libraries](https://github.com/damontecres/Wholphin/issues/13)
+- ✅ [Filter libraries](https://github.com/damontecres/Wholphin/issues/13)
 - [ ] [Profile PIN protection](https://github.com/damontecres/Wholphin/issues/268)
 - [ ] Predictive audio & subtitle track choices
 
