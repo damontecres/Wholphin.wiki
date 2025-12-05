@@ -25,6 +25,12 @@ The logs usually do not contain any personal information, but they will contain 
 
 *Always review the logs before sharing them publicly to ensure they do not contain any personal information!*
 
+## Verbose
+
+You can increase the verbosity of logs with a toggle in Settings->Advanced Settings->Verbose logging
+
+You should only use this to capture extra information for debugging specific issues because it can impact performance.
+
 ## Detailed instructions
 
 The app logs can be sent to your Jellyfin server in two ways: via a crash report or manually.
