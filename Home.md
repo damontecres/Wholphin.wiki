@@ -19,12 +19,14 @@ See [install instructions](https://github.com/damontecres/Wholphin?tab=readme-ov
 - ✅ [Subtitle styling](https://github.com/damontecres/Wholphin/issues/11)
 - ✅ [Filter libraries](https://github.com/damontecres/Wholphin/issues/13)
 - [ ] [Profile PIN protection](https://github.com/damontecres/Wholphin/issues/268)
-- [ ] Predictive audio & subtitle track choices
+- [ ] [Smart audio & subtitle track choices](https://github.com/damontecres/Wholphin/issues/378)
+- [ ] [Customize home page](https://github.com/damontecres/Wholphin/issues/399)
 
 ### Other
 - ✅ Remote control
 - ✅ [Option to override direct play](https://github.com/damontecres/Wholphin/issues/97)
 - ✅ [Alternative player backends](https://github.com/damontecres/Wholphin/issues/14)
+- [ ] [Jellyseerr support](https://github.com/damontecres/Wholphin/issues/233)
 - [ ] [Sync play support](https://github.com/damontecres/Wholphin/issues/203)
 
 ## [Gathering app logs](https://github.com/damontecres/Wholphin/wiki/Gathering-app-logs)
