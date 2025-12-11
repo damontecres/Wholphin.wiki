@@ -2,6 +2,13 @@
 
 See [install instructions](https://github.com/damontecres/Wholphin?tab=readme-ov-file#installation)
 
+## Tips & Tricks
+
+- On any grid page, such as library or TV guide, you can jump to the top by pressing Back
+    - You can jump back to where you were by pressing & holding Back
+- You can long click on a card to see a context menu of options
+- You can click on the overview text to see metadata about the file
+
 ## Roadmap
 
 ### Core functionality
