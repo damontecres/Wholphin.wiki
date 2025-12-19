@@ -37,3 +37,15 @@ See [install instructions](https://github.com/damontecres/Wholphin?tab=readme-ov
 - [ ] [Sync play support](https://github.com/damontecres/Wholphin/issues/203)
 
 ## [Gathering app logs](https://github.com/damontecres/Wholphin/wiki/Gathering-app-logs)
+
+## Differences in distribution
+
+There are no significant feature differences between GitHub releases and app store releases, such as on Google Play or Amazon AppStore, but there are a few technical differences:
+
+1. The GitHub release can update itself and app store releases cannot since the app stores handles updates
+2. App store releases may be delayed versus GitHub stable releases because the app stores have extra review steps
+3. Google Play releases are restricted to Android TV devices which are certified by Google and include the "Leanback" feature
+4. Amazon AppStore releases are restricted to Fire TV devices
+5. GitHub releases can be installed on _any_ Android device with the minimum OS version
+    - This is to allow some inexpensive TV boxes that are not certified by Google, but would still be compatible
+    - However, Wholphin is only usable with a TV remote or game controller, touch input only devices will not work!
