@@ -25,8 +25,8 @@ See [install instructions](https://github.com/damontecres/Wholphin?tab=readme-ov
 - ✅ Nav drawer customization
 - ✅ [Subtitle styling](https://github.com/damontecres/Wholphin/issues/11)
 - ✅ [Filter libraries](https://github.com/damontecres/Wholphin/issues/13)
+- ✅ [Smart audio & subtitle track choices](https://github.com/damontecres/Wholphin/issues/378)
 - [ ] [Profile PIN protection](https://github.com/damontecres/Wholphin/issues/268)
-- [ ] [Smart audio & subtitle track choices](https://github.com/damontecres/Wholphin/issues/378)
 - [ ] [Customize home page](https://github.com/damontecres/Wholphin/issues/399)
 
 ### Other
