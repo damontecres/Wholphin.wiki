@@ -9,6 +9,35 @@ See [install instructions](https://github.com/damontecres/Wholphin?tab=readme-ov
 - You can long click on a card to see a context menu of options
 - You can click on the overview text to see metadata about the file
 
+## ExoPlayer vs MPV
+
+### MPV
+ 
+#### Pros
+- Direct play pretty much everything
+- Significantly better subtitle support, particularly ASS
+- Easy subtitle offset adjustments
+- Huge amount of [configuration options](https://mpv.io/manual/stable/#options) to control many aspects of playback
+
+#### Cons
+- Cannot play HDR content on Android
+- Always decodes audio and outputs PCM
+    - So older TV without eARC will be limited to 5.1
+    - Loss of "spatial" audio
+- Can be temperamental, Wholphin's implementation is probably more prone to bugs than ExoPlayer
+
+### ExoPlayer
+
+#### Pros
+- Supports HDR playback
+- Supports audio passthrough
+- Support DRM content
+- Battle tested & backed by Google
+
+#### Cons
+- Doesn't support many codecs or containers, especially older or proprietary ones, such as avi, divx, wmv
+- ASS subtitle support is limited (#569 will help greatly)
+
 ## Roadmap
 
 ### Core functionality
@@ -26,14 +55,14 @@ See [install instructions](https://github.com/damontecres/Wholphin?tab=readme-ov
 - ✅ [Subtitle styling](https://github.com/damontecres/Wholphin/issues/11)
 - ✅ [Filter libraries](https://github.com/damontecres/Wholphin/issues/13)
 - ✅ [Smart audio & subtitle track choices](https://github.com/damontecres/Wholphin/issues/378)
-- [ ] [Profile PIN protection](https://github.com/damontecres/Wholphin/issues/268)
+- ✅ [Profile PIN protection](https://github.com/damontecres/Wholphin/issues/268)
 - [ ] [Customize home page](https://github.com/damontecres/Wholphin/issues/399)
 
 ### Other
 - ✅ Remote control
 - ✅ [Option to override direct play](https://github.com/damontecres/Wholphin/issues/97)
 - ✅ [Alternative player backends](https://github.com/damontecres/Wholphin/issues/14)
-- [ ] [Jellyseerr support](https://github.com/damontecres/Wholphin/issues/233)
+- ✅ [Jellyseerr support](https://github.com/damontecres/Wholphin/issues/233)
 - [ ] [Sync play support](https://github.com/damontecres/Wholphin/issues/203)
 
 ## [Gathering app logs](https://github.com/damontecres/Wholphin/wiki/Gathering-app-logs)
