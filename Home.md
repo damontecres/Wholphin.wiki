@@ -47,6 +47,7 @@ See [install instructions](https://github.com/damontecres/Wholphin?tab=readme-ov
 - ✅ Remember chosen audio & subtitle tracks
 - ✅ [Pass out protection](https://github.com/damontecres/Wholphin/issues/7)
 - ✅ [Support Live TV & DVR](https://github.com/damontecres/Wholphin/issues/2)
+- ✅ Support photos & albums
 - [ ] [Support Music](https://github.com/damontecres/Wholphin/issues/1)
 - [ ] [Support Music Videos](https://github.com/damontecres/Wholphin/issues/267)
 
