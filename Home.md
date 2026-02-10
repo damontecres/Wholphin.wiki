@@ -35,7 +35,7 @@ See [install instructions](https://github.com/damontecres/Wholphin?tab=readme-ov
 - Battle tested & backed by Google
 
 #### Cons
-- Doesn't support many codecs or containers, especially older or proprietary ones, such as avi, divx, wmv
+- Doesn't support some codecs or containers, especially older or proprietary ones, such as avi, divx, wmv
 - ASS subtitle support is limited (#569 will help greatly)
 
 ## Roadmap
