@@ -11,6 +11,14 @@ Including the logs in a bug report is a great way to help developers diagnose an
 
 *Always review the logs before sharing them publicly to ensure they do not contain any personal information!*
 
+## Playback issue?
+
+Starting with `v0.4.2`, you can send relevant media info to the server for debugging.
+
+On any media item, go to "More"->"Send media info log to server". It will be available in the server logs, but also in the app logs, so you can find it with the instructions below.
+
+*Always review the logs before sharing them publicly to ensure they do not contain any personal information!*
+
 ## Privacy
 
 Privacy is very important! The app will never send logs without your consent. If you choose to do so, the logs are only sent to _your_ Jellyfin server.
