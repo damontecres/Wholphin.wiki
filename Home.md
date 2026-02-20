@@ -64,6 +64,7 @@ See [install instructions](https://github.com/damontecres/Wholphin?tab=readme-ov
 - ✅ [Option to override direct play](https://github.com/damontecres/Wholphin/issues/97)
 - ✅ [Alternative player backends](https://github.com/damontecres/Wholphin/issues/14)
 - ✅ [Jellyseerr support](https://github.com/damontecres/Wholphin/issues/233)
+- [ ] [In-app screensaver](https://github.com/damontecres/Wholphin/issues/230)
 - [ ] [Sync play support](https://github.com/damontecres/Wholphin/issues/203)
 
 ## [Gathering app logs](https://github.com/damontecres/Wholphin/wiki/Gathering-app-logs)
