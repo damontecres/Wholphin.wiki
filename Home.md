@@ -22,7 +22,7 @@ See [install instructions](https://github.com/damontecres/Wholphin?tab=readme-ov
 #### Cons
 - Cannot play HDR content on Android
 - Always decodes audio and outputs PCM
-    - So older TV without eARC will be limited to 5.1
+    - So older TVs without eARC will be limited to stereo
     - Loss of "spatial" audio
 - Can be temperamental, Wholphin's implementation is probably more prone to bugs than ExoPlayer
 
@@ -31,7 +31,7 @@ See [install instructions](https://github.com/damontecres/Wholphin?tab=readme-ov
 #### Pros
 - Supports HDR playback
 - Supports audio passthrough
-- Support DRM content
+- Supports DRM content
 - Battle tested & backed by Google
 
 #### Cons
@@ -57,7 +57,7 @@ See [install instructions](https://github.com/damontecres/Wholphin?tab=readme-ov
 - ✅ [Filter libraries](https://github.com/damontecres/Wholphin/issues/13)
 - ✅ [Smart audio & subtitle track choices](https://github.com/damontecres/Wholphin/issues/378)
 - ✅ [Profile PIN protection](https://github.com/damontecres/Wholphin/issues/268)
-- [ ] [Customize home page](https://github.com/damontecres/Wholphin/issues/399)
+- ✅ [Customize home page](https://github.com/damontecres/Wholphin/issues/399)
 
 ### Other
 - ✅ Remote control
