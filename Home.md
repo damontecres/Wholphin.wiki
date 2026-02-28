@@ -2,6 +2,10 @@
 
 See [install instructions](https://github.com/damontecres/Wholphin?tab=readme-ov-file#installation)
 
+Downloader Code (latest release): `8668671`
+
+Downloader Code (develop release): `2505973`
+
 ## Tips & Tricks
 
 - On any grid page, such as library or TV guide, you can jump to the top by pressing Back
