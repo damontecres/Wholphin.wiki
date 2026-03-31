@@ -52,8 +52,8 @@ Downloader Code (develop release): `2505973`
 - ✅ [Pass out protection](https://github.com/damontecres/Wholphin/issues/7)
 - ✅ [Support Live TV & DVR](https://github.com/damontecres/Wholphin/issues/2)
 - ✅ Support photos & albums
-- [ ] [Support Music](https://github.com/damontecres/Wholphin/issues/1)
-- [ ] [Support Music Videos](https://github.com/damontecres/Wholphin/issues/267)
+- ✅ [Support Music](https://github.com/damontecres/Wholphin/issues/1)
+- ✅ [Support Music Videos](https://github.com/damontecres/Wholphin/issues/267)
 
 ### UI/UX Improvements
 - ✅ Nav drawer customization
@@ -68,7 +68,7 @@ Downloader Code (develop release): `2505973`
 - ✅ [Option to override direct play](https://github.com/damontecres/Wholphin/issues/97)
 - ✅ [Alternative player backends](https://github.com/damontecres/Wholphin/issues/14)
 - ✅ [Jellyseerr support](https://github.com/damontecres/Wholphin/issues/233)
-- [ ] [In-app screensaver](https://github.com/damontecres/Wholphin/issues/230)
+- ✅ [In-app screensaver](https://github.com/damontecres/Wholphin/issues/230)
 - [ ] [Sync play support](https://github.com/damontecres/Wholphin/issues/203)
 
 ## [Gathering app logs](https://github.com/damontecres/Wholphin/wiki/Gathering-app-logs)
