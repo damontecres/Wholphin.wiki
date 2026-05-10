@@ -75,12 +75,16 @@ Downloader Code (develop release): `2505973`
 
 ## Differences in distribution
 
-There are no significant feature differences between GitHub releases and app store releases, such as on Google Play or Amazon AppStore, but there are a few technical differences:
+There are some feature differences between GitHub releases and app store releases, such as on Google Play or Amazon AppStore. Additionally, app store updates typically take a couple extra days before they are available.
 
-1. The GitHub release can update itself and app store releases cannot since the app stores handles updates
-2. App store releases may be delayed versus GitHub stable releases because the app stores have extra review steps
-3. Google Play releases are restricted to Android TV devices which are certified by Google and include the "Leanback" feature
-4. Amazon AppStore releases are restricted to Fire TV devices
-5. GitHub releases can be installed on _any_ Android device with the minimum OS version
+| | Seerr integration | In-app updates | Supported devices | 
+| - | - | - | - |
+| [GitHub](https://github.com/damontecres/Wholphin/releases/latest/) | ✅ | ✅ | ❎ most Android and Fire TV devices |
+| [Google Play](https://play.google.com/store/apps/details?id=com.github.damontecres.wholphin) | ✅ | ❌ | ✅ Certified Android TV or Google TV only |
+| [Amazon AppStore](https://www.amazon.com/gp/product/B0G8RQQR9T/ref=mas_pm_wholphin) | ❌ | ❌ | ✅ Fire TV only |
+
+1. Google Play releases are restricted to Android TV devices which are certified by Google and include the "Leanback" feature
+2. Amazon AppStore releases are restricted to Fire TV devices
+3. GitHub releases can be installed on _any_ Android device with the minimum OS version
     - This is to allow some inexpensive TV boxes that are not certified by Google, but would still be compatible
     - However, Wholphin is only usable with a TV remote or game controller, touch input only devices will not work!
