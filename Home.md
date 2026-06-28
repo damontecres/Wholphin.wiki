@@ -73,6 +73,12 @@ Downloader Code (develop release): `2505973`
 
 ## [Gathering app logs](https://github.com/damontecres/Wholphin/wiki/Gathering-app-logs)
 
+Click above to see how to gather the app logs
+
+## [Experiment settings](https://github.com/damontecres/Wholphin/wiki/Experimental-settings)
+
+Some settings are "experimental" and may cause instabilities.
+
 ## Differences in distribution
 
 There are some feature differences between GitHub releases and app store releases, such as on Google Play or Amazon AppStore. Additionally, app store updates typically take a couple extra days before they are available.
