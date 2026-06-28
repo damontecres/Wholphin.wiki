@@ -1,0 +1,12 @@
+Experimental settings or features were introduced in [#1624](https://github.com/damontecres/Wholphin/pull/1624).
+
+These settings may cause instabilities or may need further testing. The experimental settings may be changed or removed any time. Also, the developers won't provide much support if using them.
+
+Generally, experimental settings are tweaks to playback that the majority of users don't need.
+
+
+|Name|PR|Description|
+|-|-|-|
+|Video tunneling|[#1624](https://github.com/damontecres/Wholphin/pull/1624)|Enable [video tunneling](https://developer.android.com/media/media3/exoplayer/track-selection#tunneling) which may be more efficient
+|Prefer AC3 for surround audio| [#947](https://github.com/damontecres/Wholphin/pull/947) | Transcode audio with >2 channels to AC3, usually for HDMI ARC w/ limited bandwidth
+
