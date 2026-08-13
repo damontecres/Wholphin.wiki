@@ -220,7 +220,7 @@ Depending on the playback backend, some settings are behind another menu
 
 Which backend (engine) to use for playback by default. You can also override this in the context menu using "Play with"
 
-See the [comparison betweeb ExoPlayer and MPV](https://github.com/damontecres/Wholphin/wiki#exoplayer-vs-mpv)
+See the [comparison between ExoPlayer and MPV](https://github.com/damontecres/Wholphin/wiki#exoplayer-vs-mpv)
 
 - ExoPlayer: Use ExoPlayer by default
 - MPV: Use libMPV by default
@@ -240,7 +240,7 @@ This settings controls when these decoders should be used
 
 #### Always downmix to stereo
 
-Whether surround sound audio should be downmixed server-side to stereo. This is useful if your audio system does not support any surround sound.
+Whether surround sound audio should be down-mixed server-side to stereo. This is useful if your audio system does not support any surround sound.
 
 #### Device supports AC3/Dolby Digital
 
@@ -325,7 +325,7 @@ See also [crash report](https://github.com/damontecres/Wholphin/wiki/Gathering-a
 
 ### Verbose logging
 
-If enable, the app logs significanlty more informaton. This can slightly reduce app performance.
+If enable, the app logs significantly more information. This can slightly reduce app performance.
 
 This is VERY useful if you need to report a bug!
 
