@@ -1,6 +1,6 @@
 This page shows more information about the in-app settings.
 
-Note: this is updated as of `v1.0.5.`!
+Note: this is updated as of `v1.0.5`!
 
 # Settings
 
