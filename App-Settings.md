@@ -2,6 +2,11 @@ This page shows more information about the in-app settings.
 
 Note: this is updated as of `v1.0.5`!
 
+Most new users may want to check out these settings:
+- [Remember selected tabs](#remember-selected-tabs)
+- [Pause with one click](#pause-with-one-click)
+- [Subtitle style](#subtitle-style-1)
+
 # Settings
 
 ## Interface
@@ -16,7 +21,7 @@ If not enabled, the switch user page is shown when the app opens
 
 Whether to default to the last used tab on any page in the app with tabs (except Series Overview)
 
-For example, if you want to default to the `Library` tab, enabled this and whether you select a library on the nav drawer, the library tab will be the default
+For example, if you want to default to the `Library` tab, enable this and when you select a library on the nav drawer, the library tab will be the default
 
 ### Play theme music
 
@@ -27,6 +32,57 @@ This also controls the volume, which is often higher than expected!
 ### Subtitle style
 
 See [Subtitle style](#subtitle-style-1)
+
+### Application Theme
+
+Choose the overall color theme for the app
+
+### Screensaver settings
+
+These settings apply to both the in-app and OS screensaver
+
+#### Use in-app screensaver
+
+Whether the in-app screensaver should show after inactivity. This in-app screensaver only shows if Wholphin is open, not in other apps.
+
+You can also enable the OS-level screensaver in system settings which will show even on other apps
+
+#### Start after
+
+How long before starting the screensaver
+
+#### Duration
+
+How quickly to change images
+
+#### Show clock
+
+Whether to show the clock or not. The clock does not move, so if you are concerned with burn-in, disable this!
+
+#### Animate
+
+Whether the images should slowly zoom in and out
+
+This just adds a little bit of interest instead of fully static images
+
+#### Max age rating
+
+Controls which images to show based on the movie or show's parental rating
+
+This can be used to ensure only suitable content is shown for children for example
+
+Note: if the media has no parental rating, it will never be shown unless this setting is "No max"
+
+#### Include types
+
+What types of content to use for images
+- Movies: any movies' backdrops
+- TV Shows: any TV show backdrops
+- Photos: photos from photo libraries (such as family photos!)
+
+#### Start screensaver
+
+Start the in-app screensaver to preview what it looks like
 
 ## Playback
 
@@ -63,17 +119,17 @@ This delay can be stopped by pressing "Back"
 
 ### Passout protection
 
-If "Auto play next up" is enabled, how long to automatically play the next up if there no user interaction with the app
+If "Auto play next up" is enabled, this controls how long to continue automatically playing the next up media while there no user interaction with the app
 
-This is useful to limit playback of episodes if you;'re try to fall asleep
+This is useful for limiting playback of episodes when you're try to fall asleep!
 
 ## User profile settings
 
-This settings are specific to the current user
+These settings are specific to the current user
 
 ### Profile protection
 
-Optionally add protection on this device when switch to this current profile
+Optionally add protection on this device when switching to the current profile
 
 - None: no protection, anyone can switch to this profile on this device
 - Require PIN: you must enter a PIN (D-Pad or numbers) to switch to this profile
@@ -135,29 +191,29 @@ How backdrop images should be displayed in the upper right
 
 ### Prefer showing logos for titles
 
-Show the logo image, if available, on page headers
+Show the logo image on page headers. If there is no logo, plain text is used instead.
 
-If disabled, the title of the media is shown in text instead of the log
+If disabled, the title of the media is shown as text instead of the logo
 
 ### Show media management options
 
-Whether to show the "Delete" option for media, if applicable
+Whether to show the "Delete" option for media, if the user has permission
 
 This is shown on various pages and within the context menu
 
 ### Ratings display
 
-Which ratings to show
+Which ratings to show such a parent rating or critic rating
 
 ### Slideshow duration
 
 If playing a slideshow, how long to show each photo
 
-If enabled, videos always show the full duration
-
 ### Play videos during slideshow
 
 If playing a slideshow, whether to play or skip video files
+
+If enabled, videos always play their full length regardless of the slideshow duration setting
 
 ## Playback
 
