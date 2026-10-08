@@ -87,10 +87,10 @@ There are some feature differences between GitHub releases and app store release
 | - | - | - | - |
 | [GitHub](https://github.com/damontecres/Wholphin/releases/latest/) | ✅ | ✅ | ❎ most Android and Fire TV devices |
 | [Google Play](https://play.google.com/store/apps/details?id=com.github.damontecres.wholphin) | ✅ | ❌ | ✅ Certified Android TV or Google TV only |
-| [Amazon AppStore](https://www.amazon.com/gp/product/B0G8RQQR9T/ref=mas_pm_wholphin) | ❌ | ❌ | ✅ Fire TV only |
+| [Amazon AppStore](https://www.amazon.com/gp/product/B0G8RQQR9T/ref=mas_pm_wholphin) | ❌ | ❌ | ✅ Fire TV only, not Vega OS |
 
 1. Google Play releases are restricted to Android TV devices which are certified by Google and include the "Leanback" feature
-2. Amazon AppStore releases are restricted to Fire TV devices
+2. Amazon AppStore releases are restricted to Fire TV devices. Vega OS is not supported!
 3. GitHub releases can be installed on _any_ Android device with the minimum OS version
-    - This is to allow some inexpensive TV boxes that are not certified by Google, but would still be compatible
-    - However, Wholphin is only usable with a TV remote or game controller, touch input only devices will not work!
+    - This allows installing on some inexpensive TV boxes that are not certified by Google, but are otherwise compatible
+    - Wholphin is only usable with a TV remote or game controller, touch input will not work!
